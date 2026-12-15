@@ -1,45 +1,43 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
+import React from 'react';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { 
+  View,
+  Text,
+  StyleSheet,
+  } from 'react-native';
+import FlatCards from './componants/FlatCards';
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+const App = () => {
   return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+    
+    <SafeAreaView style={styles.container}>
+      <View >
+      <FlatCards/>
+      <Text style={styles.text}>Hello World!</Text>
+      <Text>hello doston </Text>
+      <Text>hello doston </Text>
+      <Text>hello doston </Text>
     </View>
-  );
+    </SafeAreaView>
+  )
 }
 
 const styles = StyleSheet.create({
   container: {
+    alignItems:'center',
+    justifyContent:'center',
     flex: 1,
+    backgroundColor: '#8dc7ce',
+    paddingBottom:150,
+    
+  },
+  text: {
+    alignItems:'center',
+    fontSize: 24,
+    color: 'black',
   },
 });
 
-export default App;
+
+export default App
