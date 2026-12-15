@@ -6,6 +6,7 @@ import {
   StyleSheet,
   } from 'react-native';
 import FlatCards from './componants/FlatCards';
+import ActionCards from './componants/ActionCards';
 
 
 const App = () => {
@@ -18,6 +19,9 @@ const App = () => {
       <Text>hello doston </Text>
       <Text>hello doston </Text>
       <Text>hello doston </Text>
+
+      <ActionCards></ActionCards>
+
     </View>
     </SafeAreaView>
   )
